@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "name": "Cream Luxe Finish",
+    "brand": "Glowify",
+    "category": "lipsticks",
+    "color": "Nude",
+    "price": 749,
+    "rating": 4.8,
+    "reviews": 214,
+    "image": "Assets/images/lip1.png",
+    "description": "Classic nude shade",
+    "discount": "10-20%"
+  },
+  {
+    "id": 2,
+    "name": "Velvet Intense",
+    "brand": "AuraLips",
+    "category": "lipsticks",
+    "color": "Wine Red",
+    "price": 849,
+    "rating": 4.6,
+    "reviews": 180,
+    "image": "Assets/images/lip2.png",
+    "description": "Deep wine tone",
+    "discount": "20-50%"
+  }
+]

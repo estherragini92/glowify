@@ -1,0 +1,182 @@
+/*running cards*/
+
+/* Card Style */
+.card {
+  position: relative;
+  width: 260px;
+  height: 320px;
+  overflow: hidden;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+
+/* Curved Top Effect */
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  /* CURVE */
+  clip-path: ellipse(100% 85% at 50% 0%);
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.8);
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* Infinite Scroll Animation */
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-scroll {
+  animation: scroll 15s linear infinite;
+}
+/*spin images top categories*/
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 6s linear infinite;
+}
+
+/* Flower Shape  */
+.flower-bg {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+}
+
+@media (min-width: 768px) {
+  .flower-bg {
+    width: 380px;
+    height: 380px;
+  }
+}
+
+/* 🌸 Petal Flower */
+.flower-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+
+  background:
+    radial-gradient(circle at 50% 0%, #ec4899 40px, transparent 41px),
+    radial-gradient(circle at 85% 15%, #ec4899 40px, transparent 41px),
+    radial-gradient(circle at 100% 50%, #ec4899 40px, transparent 41px),
+    radial-gradient(circle at 85% 85%, #ec4899 40px, transparent 41px),
+    radial-gradient(circle at 50% 100%, #ec4899 40px, transparent 41px),
+    radial-gradient(circle at 15% 85%, #ec4899 40px, transparent 41px),
+    radial-gradient(circle at 0% 50%, #ec4899 40px, transparent 41px),
+    radial-gradient(circle at 15% 15%, #ec4899 40px, transparent 41px);
+}
+
+/* Center */
+.flower-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, #db2777 60%, transparent 61%);
+}
+
+/* Rotation */
+.flower-bg {
+  animation: spin 18s linear infinite;
+  filter: drop-shadow(0 0 25px rgba(236,72,153,0.4));
+}
+
+/* Animation */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Glitter Texture */
+.glitter {
+  background-image: 
+    radial-gradient(circle, rgba(255,255,255,0.8) 1px, transparent 1px),
+    radial-gradient(circle, rgba(255,255,255,0.6) 1px, transparent 1px);
+  background-size: 3px 3px, 6px 6px;
+  animation: sparkle 4s linear infinite;
+  opacity: 0.5;
+}
+
+/* Animation */
+@keyframes sparkle {
+  0% {
+    background-position: 0 0, 0 0;
+  }
+  100% {
+    background-position: 100px 100px, -100px 100px;
+  }
+}
+/*flash sale*/
+ /* FLOAT ANIMATION */
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    .float1 { animation: float 3s ease-in-out infinite; }
+    .float2 { animation: float 3s ease-in-out infinite 0.5s; }
+
+    /* PARTICLES */
+    .particle {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: white;
+      border-radius: 50%;
+      opacity: 0.7;
+      animation: sparkle 3s infinite ease-in-out;
+    }
+
+    @keyframes sparkle {
+      0% { transform: scale(0.5); opacity: 0.3; }
+      50% { transform: scale(1.4); opacity: 1; }
+      100% { transform: scale(0.5); opacity: 0.3; }
+    }
+/*flash sale*/
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+/*about seesaw*/
+@keyframes seesaw {
+  0%   { transform: rotate(-10deg); }
+  50%  { transform: rotate(10deg); }
+  100% { transform: rotate(-10deg); }
+}
+
+.animate-seesaw {
+  animation: seesaw 2s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+/*Custom slow spin*/
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+  animation: spinSlow 6s linear infinite;
+}
+
